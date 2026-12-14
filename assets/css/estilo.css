@@ -363,7 +363,9 @@ body.carregando .hero-marca { opacity: 0; }
   .pilha { width: 70vw; margin-top: 40px; }
   .faixas a { grid-template-columns: 34px minmax(0, 1fr) 20px; grid-template-areas: "n t s" "n a s" "n d s"; row-gap: 4px; }
   .f-a { text-align: left; }
-  .cx-acp-card.is-aberto { height: 540px !important; }
+  .cx-acp-card.is-aberto { height: 640px !important; }
+  .plataformas .cx-acp-info { min-width: 0; left: 16px; right: 16px; bottom: 18px; }
+  .embed-spotify { height: 352px; }
   .redes-palco { height: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .redes-icone { position: relative; left: auto; top: auto; transform: none; grid-column: 1 / -1; justify-self: center; height: 62vw; margin-bottom: 20px; }
   .rede, .rede.revela, .rede.revela.visto { position: relative; inset: auto; transform: none; min-width: 0; }
@@ -376,3 +378,24 @@ body.carregando .hero-marca { opacity: 0; }
   .revela { opacity: 1; transform: none; filter: none; transition: none; }
 }
 .plataformas .cx-acp-tag { opacity: 1; filter: none; transform: none; }
+
+/* ---------- agenda ---------- */
+.tabela-link { color: inherit; text-decoration: none; }
+.tabela-link .mono { display: block; margin-top: 6px; font-size: 10.5px; letter-spacing: .12em; color: var(--texto-suave); }
+.tabela-link:hover .mono { color: var(--texto); }
+.agenda-lista { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--linha); }
+.data { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr) auto; gap: 4vw; align-items: start; padding: 44px 0; border-bottom: 1px solid var(--linha); }
+.data-num { display: block; font: 400 clamp(64px, 9vw, 148px)/.9 var(--fonte-titulo); letter-spacing: -.02em; color: var(--texto); }
+.data-ano { display: block; margin-top: 14px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--texto-suave); }
+.data-tipo { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--texto-suave); margin: 0 0 12px; }
+.data-titulo { font: 400 clamp(28px, 3vw, 46px)/1.05 var(--fonte-titulo); margin: 0 0 16px; }
+.data-local { margin: 0 0 8px; font-size: 17px; }
+.data-local span { color: var(--texto-suave); }
+.data-formato { margin: 0 0 20px; color: var(--texto-suave); max-width: 46ch; }
+.data-line { font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--texto-suave); margin: 0; }
+.data-line b { color: var(--texto); font-weight: 400; }
+.data-acao { align-self: end; white-space: nowrap; }
+@media (max-width: 900px) {
+  .data { grid-template-columns: 1fr; gap: 18px; padding: 36px 0; }
+  .data-acao { justify-self: start; }
+}

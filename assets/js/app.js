@@ -138,7 +138,7 @@
       io.unobserve(e.target);
     });
   }, { rootMargin: "0px 0px -12% 0px" });
-  $$(".secao-cab, .release-frase, .release-texto p, .numero-v, .obra, .sono-generos, .faixas li, .marca, .direcao-lista li, .artistas li, .tabela tr, .booking-frase, .rede, .abertura > *").forEach(function (el) { el.classList.add("revela"); io.observe(el); });
+  $$(".secao-cab, .release-frase, .release-texto p, .numero-v, .obra, .sono-generos, .faixas li, .marca, .direcao-lista li, .artistas li, .tabela tr, .data, .booking-frase, .rede, .abertura > *").forEach(function (el) { el.classList.add("revela"); io.observe(el); });
 
   /* ---------- galeria: cada foto anda num ritmo (parallax) ---------- */
   var obras = $$(".obra");
