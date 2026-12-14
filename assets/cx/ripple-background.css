@@ -1,0 +1,4 @@
+/* Ripple Background · cx-ripple-background */
+.cx-ripple-background { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.cx-ripple-background canvas { display: block; width: 100%; height: 100%; }
+.cx-rb-ponto { position: absolute; left: -4px; top: -4px; width: 8px; height: 8px; border-radius: 50%; background: var(--texto); opacity: 0; transition: opacity .3s; }

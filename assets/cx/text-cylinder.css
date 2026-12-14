@@ -1,0 +1,7 @@
+/* Text Cylinder · cx-tcyl — cilindro 3D deitado formado por linhas de texto; gira com a rolagem
+   (ref. framerbitz.framer.website/text-cylinder). Sem efeito metálico: branco liso, apagando com a profundidade. */
+.cx-tcyl { --cx-tcyl-tam: clamp(40px, 11vw, 150px); position: relative; overflow: hidden; perspective: 1400px; }
+.cx-tcyl-cil { position: relative; margin: 0 auto; transform-style: preserve-3d; will-change: transform; }
+.cx-tcyl-face { position: absolute; left: 0; right: 0; top: 50%; margin: 0; text-align: center; white-space: nowrap;
+  font: 400 var(--cx-tcyl-tam)/1 var(--fonte-titulo, serif); color: var(--texto, #fff); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.cx-tcyl-face i { font-family: var(--fonte-it, serif); }

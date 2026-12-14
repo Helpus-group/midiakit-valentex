@@ -1,0 +1,52 @@
+/* Project Hover List · cx-project-hover-list
+   Lista numerada de projetos; no hover a linha acende, as outras apagam e uma prévia da foto segue o cursor,
+   inclinando com a velocidade. No celular, cada linha mostra uma miniatura. */
+.cx-project-hover-list { position: relative; width: 100%; max-width: 1100px; margin: 0 auto; }
+.cx-phl-linha {
+  position: relative;
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  align-items: baseline;
+  gap: 18px;
+  padding: 22px 4px;
+  border-top: 1px solid var(--linha);
+  color: var(--texto);
+  text-decoration: none;
+  transition: opacity .4s var(--ease);
+  outline: none;
+}
+.cx-phl-linha:last-child { border-bottom: 1px solid var(--linha); }
+.cx-project-hover-list.tem-ativo .cx-phl-linha:not(.is-ativa) { opacity: .35; }
+.cx-phl-n { font: 500 13px/1 var(--fonte-texto); font-variant-numeric: tabular-nums; color: var(--texto-suave); transition: color .3s; }
+.cx-phl-t { font: 600 clamp(24px, 3.2vw, 34px)/1.35 var(--fonte-titulo); letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: color .3s; }
+.cx-phl-c { font-size: 13px; color: var(--texto-suave); }
+.cx-phl-linha.is-ativa .cx-phl-n, .cx-phl-linha.is-ativa .cx-phl-t { color: var(--acento); }
+.cx-phl-linha::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: var(--acento); transform: scaleX(0); transform-origin: left; transition: transform .45s cubic-bezier(.22, 1, .36, 1); }
+.cx-phl-linha.is-ativa::after { transform: scaleX(1); }
+.cx-phl-linha:focus-visible { box-shadow: inset 0 0 0 2px var(--acento); }
+.cx-phl-mini { display: none; }
+.cx-phl-previa {
+  position: fixed; left: 0; top: 0; z-index: 50;
+  width: var(--cx-phl-w, 260px); height: var(--cx-phl-h, 320px);
+  border-radius: 12px; overflow: hidden;
+  box-shadow: 0 24px 60px rgb(0 0 0 / .35);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .35s var(--ease), scale .35s var(--ease);
+  scale: .85;
+  will-change: transform;
+}
+.cx-phl-previa.is-visivel { opacity: 1; scale: 1; }
+.cx-phl-previa img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.06); transition: opacity .3s, transform .3s; }
+.cx-phl-previa img.is-ativa { opacity: 1; transform: none; }
+/* compacto (toque ou estreito) */
+.cx-project-hover-list.is-compacto .cx-phl-linha { grid-template-columns: 28px 48px 1fr; align-items: center; gap: 12px; padding: 14px 2px; transition: transform .2s, opacity .4s; }
+.cx-project-hover-list.is-compacto .cx-phl-linha:active { transform: scale(.98); }
+.cx-project-hover-list.is-compacto .cx-phl-mini { display: block; width: 48px; height: 48px; border-radius: 10px; object-fit: cover; }
+.cx-project-hover-list.is-compacto .cx-phl-t { font-size: 19px; white-space: normal; }
+.cx-project-hover-list.is-compacto .cx-phl-meio { display: grid; }
+.cx-project-hover-list.is-compacto .cx-phl-c { grid-column: 3; margin-top: -10px; }
+.cx-project-hover-list.is-compacto .cx-phl-previa { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .cx-phl-previa { position: absolute; left: auto; right: 24px; top: 24px; transform: none !important; }
+}

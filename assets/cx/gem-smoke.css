@@ -1,0 +1,3 @@
+/* Gem Smoke · cx-gem-smoke */
+.cx-gem-smoke { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; background: #f0efea; }
+.cx-gem-smoke canvas { display: block; width: 100%; height: 100%; }

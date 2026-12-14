@@ -1,0 +1,15 @@
+/* Shoppable Reels · cx-shr */
+.cx-shr { --cx-shr-w: 200px; --cx-shr-raio: 36px; overflow: hidden; padding: 30px 0; }
+.cx-shr.is-estatico { overflow-x: auto; scrollbar-width: none; }
+.cx-shr-trilho { display: flex; gap: 22px; width: max-content; padding: 0 22px; will-change: transform; }
+.cx-shr-reel { flex: none; width: min(var(--cx-shr-w), 52vw); display: grid; gap: 10px; transform-origin: 50% 60%; }
+.cx-shr-tela { aspect-ratio: 9 / 16; border-radius: var(--cx-shr-raio); overflow: hidden; background: #000; box-shadow: 0 24px 50px -26px rgb(0 0 0 / .8); }
+.cx-shr.com-moldura .cx-shr-tela { border: 7px solid #0c0c0e; box-shadow: 0 0 0 1px rgb(255 255 255 / .14), 0 24px 50px -26px rgb(0 0 0 / .8); position: relative; }
+.cx-shr.com-moldura .cx-shr-tela::before { content: ""; position: absolute; z-index: 1; top: 8px; left: 50%; width: 34%; height: 16px; margin-left: -17%; border-radius: 99px; background: #0c0c0e; }
+.cx-shr-tela img, .cx-shr-tela video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cx-shr-chip { display: flex; gap: 10px; align-items: center; padding: 8px 12px 8px 8px; border-radius: 16px; background: var(--fundo-2); border: 1px solid var(--linha); color: var(--texto); text-decoration: none; transition: border-color .3s, transform .3s var(--ease); }
+a.cx-shr-chip:hover { border-color: var(--acento); transform: translateY(-2px); }
+.cx-shr-chip img { width: 38px; height: 38px; border-radius: 10px; object-fit: cover; flex: none; }
+.cx-shr-ct { display: grid; gap: 2px; min-width: 0; font-size: 12px; }
+.cx-shr-ct b { font-weight: 600; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cx-shr-ct span { color: var(--texto-suave); } .cx-shr-ct s { opacity: .6; }

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-idioma="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VALENTEX · Mídia kit 2027 · DJ & Producer</title>
+<meta name="description" content="VALENTEX (Fabiano Valente) · DJ e produtor · Melodic Techno, Progressive e Organic House. Mídia kit 2027: release, lançamentos, vídeos ao vivo e booking.">
+<meta property="og:title" content="VALENTEX · Mídia kit 2027">
+<meta property="og:description" content="DJ & Producer · Melodic Techno · Progressive · Organic House">
+<meta property="og:image" content="assets/fotos/hero-pista-predios.webp">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="assets/img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=gambarino@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/fotos/hero-estudio-fones.webp">
+<link rel="stylesheet" href="assets/cx/fluid-image.css">
+<link rel="stylesheet" href="assets/cx/project-hover-list.css">
+<link rel="stylesheet" href="assets/cx/accordion-cards-pro.css">
+<link rel="stylesheet" href="assets/cx/shoppable-reels.css">
+<link rel="stylesheet" href="assets/cx/gem-smoke.css">
+<link rel="stylesheet" href="assets/cx/ripple-background.css">
+<link rel="stylesheet" href="assets/cx/particles-waves.css">
+<link rel="stylesheet" href="assets/cx/character-image-reveal.css">
+<link rel="stylesheet" href="assets/cx/dna-carousel.css">
+<link rel="stylesheet" href="assets/cx/text-cylinder.css">
+<link rel="stylesheet" href="assets/css/estilo.css">
+</head>
+<body class="carregando">
+
+<!-- Carregamento: o ícone se desenha linha por linha -->
+<div class="loader" id="loader" aria-hidden="true">
+  <canvas class="loader-icone" id="loaderIcone"></canvas>
+  <span class="loader-num" id="loaderNum">000</span>
+</div>
+
+<!-- Topo (estilo Patrick Jane: nome, hora local, contato) -->
+<header class="topo" id="topo">
+  <a class="topo-marca" href="#inicio" aria-label="VALENTEX · início"><img src="assets/img/tipografia.png" alt="VALENTEX" width="1800" height="272"></a>
+  <div class="topo-meta mono">
+    <span data-en="Media kit 2027">Midiakit 2027</span>
+  </div>
+  <div class="topo-acoes">
+    <div class="idioma mono" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button><span>/</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button type="button" class="topo-menu mono" id="abrirMenu" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Seções" hidden>
+  <ol>
+    <li><a href="#release"><span class="mono">01</span> Release</a></li>
+    <li><a href="#numeros"><span class="mono">02</span> <span data-en="Numbers">Números</span></a></li>
+    <li><a href="#galeria"><span class="mono">03</span> <span data-en="Gallery">Galeria</span></a></li>
+    <li><a href="#sonoridade"><span class="mono">04</span> <span data-en="Sound">Sonoridade</span></a></li>
+    <li><a href="#musica"><span class="mono">05</span> <span data-en="Releases">Lançamentos</span></a></li>
+    <li><a href="#plataformas"><span class="mono">06</span> <span data-en="Platforms">Plataformas</span></a></li>
+    <li><a href="#aovivo"><span class="mono">07</span> <span data-en="Live">Ao vivo</span></a></li>
+    <li><a href="#palcos"><span class="mono">08</span> Line-up</a></li>
+    <li><a href="#projetos"><span class="mono">09</span> <span data-en="Projects">Projetos</span></a></li>
+    <li><a href="#redes"><span class="mono">10</span> <span data-en="Socials">Redes</span></a></li>
+    <li><a href="#booking"><span class="mono">11</span> Booking</a></li>
+  </ol>
+  <a class="menu-wpp mono" href="https://wa.me/5515996955595" target="_blank" rel="noopener">WhatsApp +55 15 99695-5595 ↗</a>
+</nav>
+
+<main>
+
+<!-- HERO · referência Mara Art: arco de cards com o fundo desfocado da mídia ativa -->
+<section class="hero" id="inicio" aria-label="VALENTEX">
+  <div class="hero-palco">
+    <div class="hero-fundo" id="heroFundo" aria-hidden="true"></div>
+    <canvas class="hero-icone" id="heroIcone" aria-hidden="true"></canvas>
+    <div class="arco" id="arco" aria-roledescription="carrossel" aria-label="Momentos"></div>
+    <div class="hero-base">
+      <ul class="hero-redes" aria-label="Redes">
+        <li><a href="https://www.instagram.com/djvalentex/" target="_blank" rel="noopener" aria-label="Instagram"><img src="assets/img/icones/instagram.svg" alt="" width="18" height="18"></a></li>
+        <li><a href="https://open.spotify.com/artist/3ewQiJuRewIToJPERQXjD4" target="_blank" rel="noopener" aria-label="Spotify"><img src="assets/img/icones/spotify.svg" alt="" width="18" height="18"></a></li>
+        <li><a href="https://www.youtube.com/@FabianoValentex" target="_blank" rel="noopener" aria-label="YouTube"><img src="assets/img/icones/youtube.svg" alt="" width="18" height="18"></a></li>
+      </ul>
+      <span class="hero-rolar mono" data-en="Scroll">Role</span>
+    </div>
+  </div>
+</section>
+
+<!-- Abertura do kit: logo grande + dados secundários -->
+<section class="abertura" aria-label="Mídia kit 2027">
+  <p class="rotulo mono"><span data-en="Media kit">Mídia kit</span> · 2027</p>
+  <h1 class="abertura-logo"><img src="assets/img/tipografia.png" alt="VALENTEX" width="1800" height="272"></h1>
+  <p class="abertura-sub mono">DJ &amp; Producer — <span data-en="Frequency that connects.">Frequência que conecta.</span></p>
+  <p class="abertura-frase"><span data-en="Music is not just sound.<br>It’s connection.">Música não é só som.<br>É conexão.</span></p>
+</section>
+
+<!-- 01 · RELEASE · referência Patrick Jane ("I design digital experiences…") -->
+<section class="secao release" id="release">
+  <header class="secao-cab">
+    <span class="mono secao-n">(01)</span>
+    <h2 class="titulo" data-en="About the artist">Sobre o artista</h2>
+    <p class="mono secao-nota" data-en="Release ready to copy for flyers, posts and press.">Release pronto para copiar em flyers, posts e imprensa.</p>
+  </header>
+  <p class="release-frase" data-cx="fluid-image" data-modo="texto" data-cor1="#ffffff" data-cor2="#c9ccd1" data-cor3="#8a8f98" data-cor4="#3a3d42" data-raio=".18" data-margem="40"><span data-en="Fabiano Valente, known as VALENTEX, is a Brazilian DJ and music producer with more than 20 years in electronic music.">Fabiano Valente, conhecido como VALENTEX, é DJ e produtor musical brasileiro com mais de 20 anos de trajetória na música eletrônica.</span></p>
+  <div class="release-corpo">
+    <figure class="release-foto"><img src="assets/fotos/release-retrato.webp" alt="VALENTEX em retrato de estúdio" data-en-alt="VALENTEX studio portrait" width="1200" height="1800" loading="lazy"></figure>
+    <div class="release-texto mono" id="releaseTexto">
+      <p data-en="His sound moves between <b>Melodic Techno, Progressive and Organic House</b>, combining emotional depth, atmosphere building and dancefloor energy.">Sua identidade sonora transita entre <b>Melodic Techno, Progressive e Organic House</b>, combinando profundidade emocional, construção de atmosfera e energia de pista.</p>
+      <p data-en="With an artistic approach based on storytelling and connection, VALENTEX delivers sets that evolve organically, taking the audience on an intense, sensory journey. Beyond technical performance, he creates experiences that connect music and emotion.">Com uma abordagem artística baseada em narrativa e conexão, VALENTEX entrega sets que evoluem de forma orgânica, conduzindo o público por uma jornada intensa e sensorial. Além da performance técnica, entrega experiências que conectam música e emoção.</p>
+      <p data-en="He has performed at clubs and events across Brazil, including Anzu Club, Bikini Club, TECHZERA and Dois Santos Lodge Resort, and has shared the stage with <b>Gui Boratto, Viktor Mora, Volac, Juicce and Gorkiz</b>.">Já se apresentou em clubs e eventos no Brasil, incluindo Anzu Club, Bikini Club, TECHZERA e Dois Santos Lodge Resort, e dividiu palco com <b>Gui Boratto, Viktor Mora, Volac, Juicce e Gorkiz</b>.</p>
+      <p class="suave" data-en="References: Tale Of Us, Mind Against and Vintage Culture — with a contemporary identity of his own.">Referências: Tale Of Us, Mind Against e Vintage Culture — com identidade própria e contemporânea.</p>
+      <div class="botoes">
+        <button type="button" class="botao" id="copiarRelease"><span data-en="Copy release">Copiar release</span></button>
+        <a class="botao botao-linha" href="https://drive.google.com/drive/folders/1A11LmKi5tEBMxcV10Wq0yngMWVXt08yC" target="_blank" rel="noopener"><span data-en="Bio / press kit ↗">Bio / presskit ↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 · NÚMEROS · ripple de linhas (biblioteca) -->
+<section class="secao numeros" id="numeros">
+  <div data-cx="ripple-background" data-cor="#3a3b3e" data-fundo="#0a0a0a" data-espaco="9" data-ponto="nao" data-sempre="sim" aria-hidden="true"></div>
+  <header class="secao-cab">
+    <span class="mono secao-n">(02)</span>
+    <h2 class="titulo" data-en="In numbers">Em números</h2>
+  </header>
+  <div class="numeros-grade">
+    <div class="numero"><span class="numero-v" data-contar="20" data-sufixo="+">0</span><span class="mono numero-r" data-en="Years in electronic music">Anos na música eletrônica</span></div>
+    <div class="numero"><span class="numero-v" data-contar="60">0</span><span class="mono numero-r" data-en="Shows">Eventos</span></div>
+    <div class="numero"><span class="numero-v" data-contar="10">0</span><span class="mono numero-r" data-en="Released tracks">Tracks lançadas</span></div>
+    <div class="numero"><span class="numero-v" data-contar="5" data-sufixo="K">0</span><span class="mono numero-r" data-en="On social media">Nas redes sociais</span></div>
+  </div>
+</section>
+
+<!-- 03 · GALERIA · referência Patrick Jane ("Selected Works", grade desencontrada) -->
+<section class="secao galeria" id="galeria">
+  <header class="secao-cab">
+    <span class="mono secao-n">(03)</span>
+    <h2 class="titulo" data-en="Studio &amp; dancefloor">Estúdio &amp; pista</h2>
+  </header>
+  <div class="cilindro" data-cx="dna-carousel" data-largura="300" data-espaco="-50" data-curva="90" data-helice=".9" data-escala="1.15" data-giro="16" data-desfoque="3" data-opacidade=".5" data-auto="3">
+    <img data-item src="assets/fotos/gal-1.webp" alt="VALENTEX em ensaio de estúdio, camisa preta e branca">
+    <img data-item src="assets/fotos/gal-4.webp" alt="VALENTEX na cabine com telões ao fundo">
+    <img data-item src="assets/fotos/gal-2.webp" alt="VALENTEX tocando sob luz vermelha">
+    <img data-item src="assets/fotos/gal-3.webp" alt="VALENTEX de chapéu no controlador, em estúdio">
+    <img data-item src="assets/fotos/hero-pista-telao.webp" alt="VALENTEX na cabine ao ar livre com telões">
+    <img data-item src="assets/fotos/gal-1.webp" alt="VALENTEX em ensaio de estúdio, camisa preta e branca">
+    <img data-item src="assets/fotos/gal-4.webp" alt="VALENTEX na cabine com telões ao fundo">
+    <img data-item src="assets/fotos/gal-2.webp" alt="VALENTEX tocando sob luz vermelha">
+    <img data-item src="assets/fotos/gal-3.webp" alt="VALENTEX de chapéu no controlador, em estúdio">
+    <img data-item src="assets/fotos/hero-pista-telao.webp" alt="VALENTEX na cabine ao ar livre com telões">
+  </div>
+  <div class="obras">
+    <div class="obras-acao">
+      <a class="botao" href="https://drive.google.com/drive/folders/1dHne813j-Z7Ms0AL0arKDU-BcuAuGi_L" target="_blank" rel="noopener"><span data-en="Press kit · high-res photos ↗">Presskit · fotos em alta ↗</span></a>
+      <a class="mono link-sub" href="https://drive.google.com/drive/folders/1peK3UVLg9XMgYCSSZtfyFBKe393saPE7?usp=drive_link" target="_blank" rel="noopener"><span data-en="Press / style ↗">Press / style ↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 04 · SONORIDADE · referência Patrick Jane ("Expertise & Services") + project-hover-list -->
+<section class="secao sonoridade" id="sonoridade">
+  <header class="secao-cab">
+    <span class="mono secao-n">(04)</span>
+    <h2 class="titulo"><span data-en="Sound &amp;<br>performance">Sonoridade &amp;<br>performance</span></h2>
+    <p class="mono secao-nota" data-en="Sets tailored to different settings: club, festival, beach and sunset.">Sets adaptados a diferentes ambientes: club, festival, beach e sunset.</p>
+  </header>
+  <div class="sono-generos" data-cx="text-cylinder" data-faces="12" data-voltas=".75" aria-label="Melodic Techno, Progressive, Organic House">
+    <span data-item>Melodic Techno</span><span data-item>Progressive</span><span data-item>Organic House</span>
+  </div>
+  <div data-cx="project-hover-list" data-largura-previa="300" data-altura-previa="380">
+    <a data-item href="#aovivo" data-imagem="assets/fotos/som-1.webp" data-alt="VALENTEX na cabine"><h3><span data-en="Progressive build-up">Construção progressiva</span></h3></a>
+    <a data-item href="#aovivo" data-imagem="assets/fotos/som-2.webp" data-alt="VALENTEX em retrato de estúdio"><h3><span data-en="Reading the dancefloor">Leitura de pista</span></h3></a>
+    <a data-item href="#aovivo" data-imagem="assets/fotos/som-3.webp" data-alt="VALENTEX tocando ao ar livre"><h3><span data-en="Balance between emotion and energy">Equilíbrio entre emoção e energia</span></h3></a>
+    <a data-item href="#aovivo" data-imagem="assets/fotos/som-4.webp" data-alt="VALENTEX em retrato de estúdio, agachado"><h3><span data-en="Strong sonic identity">Forte identidade sonora</span></h3></a>
+  </div>
+</section>
+
+<!-- 05 · LANÇAMENTOS · referência Patrick Jane (cards empilhados + lista) -->
+<section class="secao musica" id="musica">
+  <header class="secao-cab">
+    <span class="mono secao-n">(05)</span>
+    <h2 class="titulo" data-en="Music &amp; releases">Música &amp; releases</h2>
+    <p class="mono secao-nota" data-en="His productions have been featured in international playlists. He also collaborates with LUU:H, exploring new layers between Melodic and Afro-influenced sound.">Produções incluídas em playlists internacionais. Também colabora com a artista LUU:H, entre o Melodic e o Afro-influenced sound.</p>
+  </header>
+  <div class="musica-grade">
+    <div class="pilha" id="pilha" aria-hidden="true"></div>
+    <ol class="faixas" id="faixas">
+      <li data-capa="assets/capas/interstellar-amazon-mix.webp"><a href="https://open.spotify.com/track/770wdQhZNIZ0GA6l0sfajH" target="_blank" rel="noopener"><span class="mono f-n">01</span><span class="f-t">Interstellar <em>(Amazon Mix)</em></span><span class="mono f-a">TCalabrez &amp; VALENTEX</span><span class="mono f-d" data-en="Recent highlight">Destaque recente</span><span class="f-s">↗</span></a></li>
+      <li data-capa="assets/capas/oppenheimerx.webp"><a href="https://open.spotify.com/track/5fxtpx6vCmD4v34G0IzWvr" target="_blank" rel="noopener"><span class="mono f-n">02</span><span class="f-t">Oppenheimerx</span><span class="mono f-a">VALENTEX</span><span class="mono f-d"></span><span class="f-s">↗</span></a></li>
+      <li data-capa="assets/capas/technology.webp"><a href="https://open.spotify.com/track/3bNwMTYxYuPtt7iKGsc3Km" target="_blank" rel="noopener"><span class="mono f-n">03</span><span class="f-t">Technology</span><span class="mono f-a">VALENTEX &amp; LUU:H</span><span class="mono f-d"></span><span class="f-s">↗</span></a></li>
+      <li data-capa="assets/capas/shade.webp"><a href="https://open.spotify.com/album/0vbbA6NuS8tvDV1TV1CkgK" target="_blank" rel="noopener"><span class="mono f-n">04</span><span class="f-t">Shade</span><span class="mono f-a">VALENTEX &amp; LUU:H</span><span class="mono f-d"></span><span class="f-s">↗</span></a></li>
+      <li data-capa="assets/capas/fly-away.webp"><a href="https://open.spotify.com/track/3P4Axr4cyJCQJH994WaID1" target="_blank" rel="noopener"><span class="mono f-n">05</span><span class="f-t">Fly Away</span><span class="mono f-a">VALENTEX &amp; LUU:H</span><span class="mono f-d"></span><span class="f-s">↗</span></a></li>
+      <li data-capa="assets/capas/prophecy.webp"><a href="https://open.spotify.com/track/0laZ52g4WQSZIa5PAZSOEy" target="_blank" rel="noopener"><span class="mono f-n">06</span><span class="f-t">Prophecy</span><span class="mono f-a">VALENTEX</span><span class="mono f-d"></span><span class="f-s">↗</span></a></li>
+      <li data-capa="assets/capas/genesis.webp"><a href="https://open.spotify.com/track/0CYAqEfvHdbg6JKspqSqGv" target="_blank" rel="noopener"><span class="mono f-n">07</span><span class="f-t">Genesis</span><span class="mono f-a">VALENTEX</span><span class="mono f-d"></span><span class="f-s">↗</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 06 · PLATAFORMAS · Spotify, SoundCloud e YouTube (accordion-cards-pro) -->
+<section class="secao plataformas" id="plataformas">
+  <header class="secao-cab">
+    <span class="mono secao-n">(06)</span>
+    <h2 class="titulo" data-en="Listen &amp; watch">Ouça &amp; assista</h2>
+    <p class="mono secao-nota" data-en="Spotify, SoundCloud and YouTube in one place.">Spotify, SoundCloud e YouTube num lugar só.</p>
+  </header>
+  <div data-cx="accordion-cards-pro" data-altura="560" data-gap="10" data-cresce="3.4" data-clique="sim" data-numero="sim" data-parallax="sim">
+    <div data-item data-imagem="assets/capas/interstellar-amazon-mix.webp" data-alt="Capa de Interstellar" data-tag="Spotify">
+      <h3><span data-en="Productions &amp; collabs.">Produções e collabs.</span></h3>
+      <iframe class="embed embed-spotify" title="VALENTEX no Spotify" data-src="https://open.spotify.com/embed/artist/3ewQiJuRewIToJPERQXjD4?utm_source=generator&theme=0" height="232" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      <a data-cta href="https://open.spotify.com/artist/3ewQiJuRewIToJPERQXjD4"><span data-en="Open on Spotify ↗">Abrir no Spotify ↗</span></a>
+    </div>
+    <div data-item data-imagem="assets/video/hero-bourning-rosto.jpg" data-alt="VALENTEX em close no Bourning" data-tag="SoundCloud">
+      <h3><span data-en="Sets &amp; mixes.">Sets e mixes.</span></h3>
+      <p class="sc-texto" data-en="Full sets and mixes on SoundCloud — club, festival, beach and sunset.">Sets e mixes completos no SoundCloud — club, festival, beach e sunset.</p>
+      <a data-cta href="#soundcloud" class="sc-link"><span data-en="Open on SoundCloud ↗">Abrir no SoundCloud ↗</span></a>
+    </div>
+    <div data-item data-imagem="assets/video/hero-techzera-cabine.jpg" data-alt="VALENTEX na cabine do Techzera" data-tag="YouTube">
+      <h3><span data-en="Aftermovies &amp; live sets.">Aftermovies e sets ao vivo.</span></h3>
+      <iframe class="embed embed-yt" title="Aftermovie VALENTEX" data-src="https://www.youtube-nocookie.com/embed/5fO3lmxHFx4?rel=0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <a data-cta href="https://www.youtube.com/@FabianoValentex"><span data-en="YouTube channel ↗">Canal no YouTube ↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 07 · AO VIVO · shoppable-reels (os reels do DJ); clique abre com som -->
+<section class="secao aovivo" id="aovivo">
+  <header class="secao-cab">
+    <span class="mono secao-n">(07)</span>
+    <h2 class="titulo" data-en="Live experience">Live experience</h2>
+    <p class="mono secao-nota" data-en="Tap a video to watch it with sound.">Toque num vídeo para assistir com som.</p>
+  </header>
+  <div class="reels" data-cx="shoppable-reels" data-velocidade="34" data-largura="250" data-raio="6" data-centro="1.06">
+    <video data-item src="assets/video/reel-techzera.mp4" poster="assets/video/reel-techzera.jpg" data-produto="Techzera" data-preco="Reels · 2026"></video>
+    <video data-item src="assets/video/reel-bourning.mp4" poster="assets/video/reel-bourning.jpg" data-produto="Bourning" data-preco="Reels"></video>
+    <video data-item src="assets/video/reel-boho.mp4" poster="assets/video/reel-boho.jpg" data-produto="Boho" data-preco="Reels"></video>
+    <video data-item src="assets/video/reel-techzera.mp4" poster="assets/video/reel-techzera.jpg" data-produto="Techzera" data-preco="Reels · 2026"></video>
+    <video data-item src="assets/video/reel-bourning.mp4" poster="assets/video/reel-bourning.jpg" data-produto="Bourning" data-preco="Reels"></video>
+    <video data-item src="assets/video/reel-boho.mp4" poster="assets/video/reel-boho.jpg" data-produto="Boho" data-preco="Reels"></video>
+  </div>
+  <div class="botoes centro">
+    <a class="botao botao-linha" href="https://youtu.be/5fO3lmxHFx4" target="_blank" rel="noopener"><span data-en="Watch live experience ↗">Assistir live experience ↗</span></a>
+    <a class="botao botao-linha" href="https://youtu.be/tWI_tVR5G6M" target="_blank" rel="noopener">Aftermovie · VTX Records ↗</a>
+  </div>
+</section>
+
+<!-- 08 · LINE-UP · referência Patrick Jane ("Words from Clients" + "Awards") -->
+<section class="secao palcos" id="palcos">
+  <header class="secao-cab">
+    <span class="mono secao-n">(08)</span>
+    <h2 class="titulo titulo-gigante" data-cx="character-image-reveal" data-imagens="assets/video/hero-techzera-logo.jpg, assets/fotos/booking.webp, assets/video/hero-bourning-domo.jpg, assets/fotos/hero-pista-vermelho.webp" data-tamanho=".9em">Line-up</h2>
+    <p class="mono secao-nota" data-en="Clubs and events in Brazil, and artists he has shared the stage with.">Clubs e eventos no Brasil e artistas com quem dividiu palco.</p>
+  </header>
+  <div class="palcos-grade">
+    <div>
+      <p class="rotulo mono" data-en="Shared the stage with">Dividiu palco com</p>
+      <ol class="artistas">
+        <li><span class="mono">01</span>Gui Boratto</li>
+        <li><span class="mono">02</span>Viktor Mora</li>
+        <li><span class="mono">03</span>Volac</li>
+        <li><span class="mono">04</span>Juicce</li>
+        <li><span class="mono">05</span>Gorkiz</li>
+      </ol>
+    </div>
+    <div>
+      <p class="rotulo mono" data-en="Clubs &amp; events">Clubs &amp; eventos</p>
+      <table class="tabela mono">
+        <thead><tr><th>Nº</th><th data-en="Venue / event">Casa / evento</th><th data-en="Type">Tipo</th></tr></thead>
+        <tbody>
+          <tr><td>01</td><td>Anzu Club</td><td>Club</td></tr>
+          <tr><td>02</td><td>Bikini Club</td><td>Club</td></tr>
+          <tr><td>03</td><td>TECHZERA</td><td data-en="Event">Evento</td></tr>
+          <tr><td>04</td><td>Bourning</td><td data-en="Event">Evento</td></tr>
+          <tr><td>05</td><td>Dois Santos Lodge Resort</td><td>Resort</td></tr>
+          <tr><td>06</td><td>Imersão Sounds</td><td data-en="Own event">Evento autoral</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 09 · PROJETOS & 2027 · o ícone cheio de fumaça (gem-smoke) -->
+<section class="secao projetos" id="projetos">
+  <header class="secao-cab">
+    <span class="mono secao-n">(09)</span>
+    <h2 class="titulo" data-en="Projects &amp; brands">Projetos &amp; marcas</h2>
+    <p class="mono secao-nota" data-en="Founder of VTX Records and creator of Imersão Sounds.">Fundador da VTX Records e idealizador do Imersão Sounds.</p>
+  </header>
+  <div class="marcas">
+    <a class="marca" href="https://www.instagram.com/VTXRECORD" target="_blank" rel="noopener">
+      <img src="assets/marcas/vtx.png" alt="VTX Records" width="682" height="366" loading="lazy">
+      <span class="mono marca-r" data-en="Label · @vtxrecord ↗">Gravadora · @vtxrecord ↗</span>
+      <p data-en="A label dedicated to developing sonic identity and new talent in electronic music.">Gravadora voltada ao desenvolvimento de identidade sonora e de novos talentos na música eletrônica.</p>
+    </a>
+    <a class="marca" href="https://www.instagram.com/IMERSAOSOUNDS" target="_blank" rel="noopener">
+      <img src="assets/marcas/imersao.png" alt="Imersão Sounds" width="907" height="344" loading="lazy">
+      <span class="mono marca-r" data-en="Own event · @imersaosounds ↗">Evento autoral · @imersaosounds ↗</span>
+      <p data-en="An original event connecting music, nature and immersive experiences. <b>3rd edition · 2027.</b>">Evento autoral que conecta música, natureza e experiências imersivas. <b>3ª edição · 2027.</b></p>
+    </a>
+  </div>
+  <div class="direcao">
+    <div class="direcao-gema" data-cx="gem-smoke" data-imagem="assets/img/icone-grosso.png" data-c1="#101113" data-c2="#c9ccd1" data-cor-fundo="#0a0a0a" data-cor-interna="#ffffff" data-tamanho=".82" data-brilho-externo=".5" data-dist-interna=".7" data-velocidade=".8" aria-hidden="true"></div>
+    <div class="direcao-texto">
+      <p class="rotulo mono" data-en="2027 focus">Direção 2027</p>
+      <p class="direcao-lead" data-en="In 2027, VALENTEX expands his work with a focus on:">Em 2027, VALENTEX expande sua atuação com foco em:</p>
+      <ol class="direcao-lista">
+        <li><span class="mono">01</span><span data-en="Performances at festivals and larger-scale events">Apresentações em festivais e eventos de maior porte</span></li>
+        <li><span class="mono">02</span><span data-en="Developing VTX Records">Desenvolvimento da VTX Records</span></li>
+        <li><span class="mono">03</span><span data-en="Expanding Imersão Sounds as an immersive experience — 3rd edition in 2027">Expansão do Imersão Sounds como experiência imersiva — 3ª edição em 2027</span></li>
+        <li><span class="mono">04</span><span data-en="Exclusive sets tailored to club, festival, beach and sunset">Sets exclusivos adaptados a club, festival, beach e sunset</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · REDES · nos vértices do ícone -->
+<section class="secao redes" id="redes">
+  <header class="secao-cab">
+    <span class="mono secao-n">(10)</span>
+    <h2 class="titulo" data-en="Follow VALENTEX">Acompanhe VALENTEX</h2>
+    <p class="mono secao-nota" data-en="Official profiles.">Perfis oficiais.</p>
+  </header>
+  <div class="redes-palco">
+    <canvas class="redes-icone" id="redesIcone" aria-hidden="true"></canvas>
+    <a class="rede r-topo" href="https://www.instagram.com/djvalentex/" target="_blank" rel="noopener"><img src="assets/img/icones/instagram.svg" alt="" width="22" height="22"><span class="rede-n">Instagram</span><span class="mono rede-h">@djvalentex ↗</span></a>
+    <a class="rede r-esq" href="https://open.spotify.com/artist/3ewQiJuRewIToJPERQXjD4" target="_blank" rel="noopener"><img src="assets/img/icones/spotify.svg" alt="" width="22" height="22"><span class="rede-n">Spotify</span><span class="mono rede-h">VALENTEX ↗</span></a>
+    <a class="rede r-dir" href="https://www.youtube.com/@FabianoValentex" target="_blank" rel="noopener"><img src="assets/img/icones/youtube.svg" alt="" width="22" height="22"><span class="rede-n">YouTube</span><span class="mono rede-h">@FabianoValentex ↗</span></a>
+    <a class="rede r-base sc-link" href="#soundcloud" target="_blank" rel="noopener"><img src="assets/img/icones/soundcloud.svg" alt="" width="22" height="22"><span class="rede-n">SoundCloud</span><span class="mono rede-h">VALENTEX ↗</span></a>
+  </div>
+</section>
+
+<!-- 11 · BOOKING + rodapé -->
+<section class="secao booking" id="booking">
+  <div data-cx="particles-waves" data-cor="#c9ccd1" data-cor-2="#ffffff" data-ponto=".5" data-colunas="150" data-linhas="56" data-altura=".8" data-torcao=".25" aria-hidden="true"></div>
+  <div class="booking-conteudo">
+    <span class="mono secao-n">(11)</span>
+    <p class="booking-frase"><span data-en="Let’s book<br>a date?">Vamos fechar<br>uma data?</span></p>
+    <div class="booking-grade">
+      <figure class="booking-foto"><img src="assets/fotos/booking.webp" alt="VALENTEX tocando com o público atrás" data-en-alt="VALENTEX playing with the crowd behind him" width="1800" height="1200" loading="lazy"></figure>
+      <div class="booking-dados">
+        <p class="mono rotulo">Fabiano Valente — VALENTEX</p>
+        <a class="botao botao-cheio" href="https://wa.me/5515996955595?text=Ol%C3%A1%2C%20VALENTEX!%20Vi%20o%20m%C3%ADdia%20kit%20e%20gostaria%20de%20falar%20sobre%20uma%20data." data-en-href="https://wa.me/5515996955595?text=Hi%20VALENTEX!%20I%20saw%20the%20media%20kit%20and%20would%20like%20to%20talk%20about%20a%20date." target="_blank" rel="noopener">WhatsApp · +55 15 99695-5595 ↗</a>
+        <a class="botao botao-linha" href="mailto:v4lentex@gmail.com?subject=Booking%20VALENTEX">v4lentex@gmail.com ↗</a>
+        <ul class="downloads mono">
+          <li><a href="https://drive.google.com/drive/folders/1A11LmKi5tEBMxcV10Wq0yngMWVXt08yC" target="_blank" rel="noopener"><span data-en="Bio / press kit">Bio / presskit</span> <i>Google Drive ↗</i></a></li>
+          <li><a href="https://drive.google.com/drive/folders/1dHne813j-Z7Ms0AL0arKDU-BcuAuGi_L" target="_blank" rel="noopener"><span data-en="Photos">Fotos</span> <i>Google Drive ↗</i></a></li>
+          <li><a href="https://drive.google.com/drive/folders/1peK3UVLg9XMgYCSSZtfyFBKe393saPE7?usp=drive_link" target="_blank" rel="noopener">Press / style <i>Google Drive ↗</i></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <img class="rodape-logo" src="assets/img/tipografia.png" alt="VALENTEX" width="1800" height="272" loading="lazy">
+  <nav class="rodape-nav" aria-label="Atalhos">
+    <a href="#release">Release</a><a href="#musica" data-en="Music">Música</a><a href="#booking" data-en="Contact">Contato</a>
+  </nav>
+  <div class="rodape-base mono">
+    <span>IG · <a href="https://www.instagram.com/djvalentex/" target="_blank" rel="noopener">@djvalentex</a> · <a href="https://www.instagram.com/VTXRECORD" target="_blank" rel="noopener">@vtxrecord</a> · <a href="https://www.instagram.com/IMERSAOSOUNDS" target="_blank" rel="noopener">@imersaosounds</a></span>
+    <span data-en="© 2027 VALENTEX · Frequency that connects">© 2027 VALENTEX · Frequência que conecta</span>
+  </div>
+</footer>
+
+<!-- vídeo com som (reels) -->
+<div class="modal" id="modal" hidden>
+  <button type="button" class="modal-fechar mono" id="modalFechar" data-en="Close ✕">Fechar ✕</button>
+  <video id="modalVideo" playsinline controls></video>
+</div>
+<div class="aviso mono" id="aviso" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/icone.js"></script>
+<script src="assets/cx/fluid-image.js"></script>
+<script src="assets/cx/project-hover-list.js"></script>
+<script src="assets/cx/accordion-cards-pro.js"></script>
+<script src="assets/cx/shoppable-reels.js"></script>
+<script src="assets/cx/gem-smoke.js"></script>
+<script src="assets/cx/ripple-background.js"></script>
+<script src="assets/cx/particles-waves.js"></script>
+<script src="assets/cx/character-image-reveal.js"></script>
+<script src="assets/cx/dna-carousel.js"></script>
+<script src="assets/cx/text-cylinder.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/i18n.js"></script>
+</body>
+</html>
