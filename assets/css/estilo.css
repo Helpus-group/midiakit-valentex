@@ -161,8 +161,14 @@ body.carregando .hero-marca { opacity: 0; }
 .release-texto .suave { color: var(--texto-suave); }
 
 /* ---------- números ---------- */
+/* vídeos do telão como fundo de bloco (Números e Booking) */
+.numeros, .booking { position: relative; isolation: isolate; }
+.fundo-telao { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; pointer-events: none; }
+.numeros::before, .booking::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.numeros::before { background: linear-gradient(180deg, #0a0a0a 0%, rgba(10,10,10,.55) 22%, rgba(10,10,10,.55) 78%, #0a0a0a 100%); }
+.booking::before { background: linear-gradient(180deg, #0a0a0a 0%, rgba(10,10,10,.45) 25%, rgba(10,10,10,.7) 100%); }
 .numeros { overflow: hidden; }
-.numeros .cx-ripple-background { opacity: .55; }
+.numeros .numero-r, .numeros .numero-v, .booking .rotulo, .booking-frase { text-shadow: 0 1px 14px rgba(0,0,0,.85), 0 0 2px rgba(0,0,0,.6); }
 .numeros-grade { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
 .numero { display: grid; gap: 14px; padding-top: 22px; border-top: 1px solid var(--linha); }
 .numero-v { font: 400 clamp(72px, 9.5vw, 168px)/.9 var(--fonte-titulo); font-variant-numeric: tabular-nums; }
@@ -297,7 +303,6 @@ body.carregando .hero-marca { opacity: 0; }
 
 /* ---------- booking ---------- */
 .booking { min-height: 100vh; overflow: hidden; }
-.booking .cx-particles-waves { opacity: .5; }
 .booking-conteudo { position: relative; z-index: 1; }
 .booking-frase { margin: 4vh 0 10vh; font: 400 clamp(60px, 10vw, 170px)/.88 var(--fonte-titulo); }
 .booking-grade { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 5vw; align-items: end; }

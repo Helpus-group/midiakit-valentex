@@ -223,3 +223,15 @@
     if (e.key === "Escape") { if (!modal.hidden) fecharModal(); if (!menu.hidden) menuAbrir(false); }
   });
 })();
+
+/* vídeos do telão: só tocam quando o bloco está na tela */
+(() => {
+  const vids = document.querySelectorAll('video.fundo-telao');
+  if (!vids.length) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting) { v.preload = 'auto'; v.play().catch(() => {}); } else v.pause();
+  }), { rootMargin: '200px 0px' });
+  vids.forEach(v => io.observe(v));
+})();
