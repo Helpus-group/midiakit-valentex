@@ -207,6 +207,15 @@
   // depois que o accordion-cards-pro remontar os cards (ele recria os links)
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", soundcloud); else soundcloud();
 
+  /* ---------- plataformas no celular: ao abrir uma miniatura, ela sobe pro topo; rola até lá ---------- */
+  var acp = $(".plataformas [data-cx='accordion-cards-pro']");
+  if (acp) acp.addEventListener("click", function (e) {
+    var c = e.target.closest(".cx-acp-card");
+    if (!c || e.target.closest("a") || !matchMedia("(max-width: 760px)").matches) return;
+    var top = acp.getBoundingClientRect().top;
+    if (top < 0 || top > innerHeight * .4) window.scrollBy({ top: top - 80, behavior: "smooth" });
+  });
+
   /* ---------- reels: clique abre com som ---------- */
   var modal = $("#modal"), mv = $("#modalVideo");
   function fecharModal() { mv.pause(); mv.removeAttribute("src"); mv.load(); modal.hidden = true; document.body.classList.remove("modal-on"); }

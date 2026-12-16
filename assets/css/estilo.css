@@ -399,3 +399,17 @@ body.carregando .hero-marca { opacity: 0; }
   .data { grid-template-columns: 1fr; gap: 18px; padding: 36px 0; }
   .data-acao { justify-self: start; }
 }
+
+/* ---------- plataformas no celular: aberto em cima, os outros em miniaturas 4:5 lado a lado (não corta o rosto) ---------- */
+@media (max-width: 760px) {
+  .plataformas .cx-accordion-cards-pro { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .plataformas .cx-acp-card { height: auto; aspect-ratio: 4 / 5; transition: none; }
+  .plataformas .cx-acp-card.is-aberto { grid-column: 1 / -1; order: -1; aspect-ratio: auto; height: 640px !important; }
+  .plataformas .cx-acp-card:nth-child(2) img { object-position: 45% 30%; }
+  .plataformas .cx-acp-card:nth-child(3) img { object-position: 36% 28%; }
+  .plataformas .cx-acp-card:not(.is-aberto) img { filter: saturate(.8) brightness(.7); }
+  .plataformas .cx-acp-card:not(.is-aberto)::after { opacity: 1; background: linear-gradient(180deg, transparent 55%, rgb(0 0 0 / .7)); }
+  .plataformas .cx-acp-card:not(.is-aberto) .cx-acp-tag { top: auto; right: auto; left: 12px; bottom: 12px; }
+  .plataformas .cx-acp-card:not(.is-aberto) .cx-acp-tag::after { content: " ↗"; }
+  .plataformas .cx-acp-card:not(.is-aberto) .cx-acp-info { display: none; }
+}
