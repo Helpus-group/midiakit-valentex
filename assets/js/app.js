@@ -105,7 +105,7 @@
     icHero.p.giro = pos * 0.42 + entrada * 0.5;
     if (document.body.classList.contains("pronto")) icHero.p.alfa = 1 - entrada * 0.55;
     icHero.p.onda += ((document.body.classList.contains("pronto") ? 0.35 : 0) - icHero.p.onda) * 0.015;
-    hero.style.setProperty("--entrada", entrada.toFixed(3));
+    hero.style.setProperty("--entrada", entrada.toFixed(3)); var intro = $(".hero-intro"); if (intro) intro.style.visibility = entrada > .45 ? "hidden" : "";
   }
   requestAnimationFrame(quadroHero);
 
