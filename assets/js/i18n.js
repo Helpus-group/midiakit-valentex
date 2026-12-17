@@ -3,7 +3,7 @@
      data-en="..."                         troca o conteúdo (innerHTML)
      data-en-alt / -aria-label / -href / -title   trocam o atributo
    A escolha fica salva (localStorage) e pode vir na URL: ?lang=en ou ?lang=pt.
-   Sem escolha salva, segue o idioma do navegador.
+   Sem escolha salva, o padrão é português (PT).
    Roda depois dos componentes da biblioteca (eles copiam os atributos ao montar). */
 (function () {
   "use strict";
@@ -13,7 +13,7 @@
     var q = new URLSearchParams(location.search).get("lang");
     if (q === "en" || q === "pt") return q;
     try { var s = localStorage.getItem(CHAVE); if (s) return s; } catch (e) {}
-    return /^pt/i.test(navigator.language || "pt") ? "pt" : "en";
+    return "pt";
   }
 
   function aplicar(l) {
