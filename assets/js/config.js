@@ -1,7 +1,7 @@
 /* VALENTEX · dados que mudam com frequência (atualizar aqui) */
 window.VALENTEX = {
   // link do perfil no SoundCloud (vazio = botões mostram "em breve")
-  soundcloud: "",
+  soundcloud: "https://soundcloud.com/fabiano-valente-873596190",
 
   // cards da hero (arco). titulo: [pt, en]. tipo "video" toca sem som quando está no centro.
   hero: [
