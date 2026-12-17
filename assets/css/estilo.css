@@ -62,9 +62,9 @@ body.carregando .topo { opacity: 0; }
 .topo-meta a:hover { text-decoration: underline; }
 .topo-acoes { display: flex; gap: 22px; align-items: center; justify-self: end; }
 .topo-meta { letter-spacing: .2em; }
-.idioma { display: flex; gap: 6px; align-items: center; color: var(--texto-suave); }
-.idioma button { background: none; border: 0; padding: 2px; cursor: pointer; color: var(--texto-suave); letter-spacing: .1em; }
-.idioma button[aria-pressed="true"] { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.idioma { display: flex; align-items: stretch; border: 1px solid var(--linha); background: rgb(10 10 10 / .45); } .idioma span { display: none; }
+.idioma button { background: none; border: 0; padding: 9px 13px; min-height: 38px; cursor: pointer; color: var(--texto-suave); letter-spacing: .1em; }
+.idioma button[aria-pressed="true"] { background: #fff; color: #0a0a0a; } .idioma button:hover { color: #fff; } .idioma button[aria-pressed="true"]:hover { color: #0a0a0a; }
 .topo-menu { background: none; border: 1px solid var(--linha); padding: 7px 12px; cursor: pointer; text-transform: uppercase; letter-spacing: .14em; font-size: 10.5px; transition: background .3s, color .3s; }
 .topo-menu:hover { background: #fff; color: #0a0a0a; }
 
